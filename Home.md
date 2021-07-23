@@ -1,1 +1,1 @@
-Welcome to the google-api wiki!
+[![CodeQL](https://github.com/Apidwalin/google-api/actions/workflows/codeql-analysis.yml/badge.svg?branch=master)](https://github.com/Apidwalin/google-api/actions/workflows/codeql-analysis.yml)
